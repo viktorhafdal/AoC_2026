@@ -2,11 +2,11 @@
 
 namespace AoC_2026.Days
 {
-    internal class Day1 : AdventDayBase
+    public class Day1 : AdventDayBase
     {
         public override string AdventDay => "day1";
 
-        public static void Part1(string input)
+        public static int Part1(string input)
         {
             var seen = NormalizeAndCountInput(input);
 
@@ -20,10 +20,10 @@ namespace AoC_2026.Days
 
             var result = topThree[0] * topThree[1] * topThree[2];
 
-            Console.WriteLine($"Multiplying the top 3 occurences gives: {result}");
+            return result;
         }
 
-        public static void Part2(string input)
+        public static int Part2(string input)
         {
             var seen = NormalizeAndCountInput(input);
 
@@ -37,7 +37,7 @@ namespace AoC_2026.Days
 
             var result = bottomThree[0] * bottomThree[1] * bottomThree[2];
 
-            Console.WriteLine($"Multiplying the bottom 3 occurences gives: {result}");
+            return result;
         }
 
         private static Dictionary<int, int> NormalizeAndCountInput(string input)

@@ -3,19 +3,23 @@
     internal static class InputReader
     {
         internal static string ReadInputToString(string adventDay, bool isTest = false)
+            => File.ReadAllText(ProvideFilePathLocation(adventDay, isTest));
+
+        internal static string ProvideFilePathLocation(string adventDay, bool isTest = false)
         {
-            var relativeInputFolderPath = $"../../../Input/";
             var fileName = isTest
                 ? $"{adventDay}_test_input.txt"
                 : $"{adventDay}_input.txt";
 
-            var inputFilePath = Path.Join
-            (
-                relativeInputFolderPath,
-                fileName
-            );
+            var rootPath = Path
+                .Join
+                (
+                    AppContext.BaseDirectory,
+                    "Input",
+                    fileName
+                );
 
-            return File.ReadAllText(inputFilePath);
+            return rootPath;
         }
     }
 }
