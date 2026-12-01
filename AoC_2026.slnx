@@ -1,2 +1,4 @@
 <Solution>
+  <Project Path="AoC_2026.Days/AoC_2026.Days.csproj" />
+  <Project Path="AoC_2026.Tests/AoC_2026.Tests.csproj" />
 </Solution>
