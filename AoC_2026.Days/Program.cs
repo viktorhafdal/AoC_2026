@@ -1,12 +1,14 @@
-﻿namespace AoC_2026.Days
+﻿using AoC_2026.Days.Days;
+
+namespace AoC_2026.Days
 {
     internal class Program
     {
+        private static readonly Day1 _day1 = new();
+
         public static void Main(string[] args)
         {
-            var day1 = new Day1();
-            Day1.Part1(day1.FileInput);
-            Day1.Part2(day1.FileInput);
+            _day1.Run();
         }
     }
 }

@@ -1,12 +1,19 @@
 ﻿using AoC_2026.Days.Bases;
+using AoC_2026.Days.Interfaces;
 
-namespace AoC_2026.Days
+namespace AoC_2026.Days.Days
 {
-    public class Day1 : AdventDayBase
+    public class Day1 : AdventDayBase, IAdventDay
     {
         public override string AdventDay => "day1";
 
-        public static int Part1(string input)
+        public void Run()
+        {
+            Part1(FileInput);
+            Part2(FileInput);
+        }
+
+        public int Part1(string input)
         {
             var seen = NormalizeAndCountInput(input);
 
@@ -23,7 +30,7 @@ namespace AoC_2026.Days
             return result;
         }
 
-        public static int Part2(string input)
+        public int Part2(string input)
         {
             var seen = NormalizeAndCountInput(input);
 
